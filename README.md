@@ -1,38 +1,65 @@
-# 🚢 Sailing Through the Titanic Disaster
+# 🚢 Titanic Disaster Classification
 
-This project analyzes the famous **Titanic survival dataset** using Python and Jupyter Notebook.  
-It explores the factors that influenced passenger survival and builds predictive models to estimate survival outcomes.
+This repository contains a **machine learning project** that analyzes the famous Titanic dataset and predicts passenger survival.  
+It demonstrates the end-to-end data science workflow: data preprocessing, exploratory data analysis, feature engineering, and training classification models.
 
----
 
-## 📊 Features
-- **Data Cleaning & Preprocessing**  
-  Handle missing values, encode categorical variables, and scale numerical features.  
+## 📊 Project Overview
+The Titanic dataset is one of the most well-known datasets in data science.  
+This project explores:
+- Key factors that influenced passenger survival (age, class, gender, etc.)
+- Data preprocessing and cleaning
+- Exploratory Data Analysis (EDA) with visualizations
+- Feature engineering to improve model accuracy
+- Machine learning classification models
+- Model evaluation and comparison
 
-- **Exploratory Data Analysis (EDA)**  
-  Visualize survival rates by passenger class, gender, age groups, and embarkation point.  
-
-- **Feature Engineering**  
-  Create meaningful new features (e.g., family size, titles, cabin categories).  
-
-- **Machine Learning Models**  
-  Train and evaluate models such as Logistic Regression, Decision Trees, and Random Forests.  
-
-- **Performance Evaluation**  
-  Compare models using accuracy, precision, recall, and F1-score.  
-
----
 
 ## 🛠️ Tech Stack
-- **Python 3.x**
+- **Python 3.11.9**
 - **Jupyter Notebook**
 - **Pandas / NumPy**
 - **Matplotlib / Seaborn**
 - **Scikit-learn**
 
----
-
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/sailing-through-the-titanic-disaster.git
+   git clone https://github.com/FaresAlnamla/Titanic-Disaster-Classification.git
+   ```
+
+2. Navigate into the folder:
+   ```bash
+   cd Titanic-Disaster-Classification
+   ```
+
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Launch Jupyter Notebook and open:
+   ```bash
+   jupyter notebook sailing-through-the-titanic-disaster.ipynb
+   ```
+
+
+## 📈 Results
+- Identified survival patterns based on gender, class, and age  
+- Built classification models such as Logistic Regression, Decision Tree, and Random Forest  
+- Improved prediction accuracy through feature engineering  
+
+
+## 📌 Use Cases
+- Educational resource for learning data preprocessing, EDA, and classification  
+- Portfolio project to showcase applied machine learning skills  
+- Starter project for Kaggle competitions  
+
+
+
+## 📎 License
+This project is licensed under the MIT License.
+
+
+## 🔖 Hashtags
+#Python #DataScience #MachineLearning #Kaggle #Titanic #JupyterNotebook #DataVisualization #FeatureEngineering #ML #Analytics
